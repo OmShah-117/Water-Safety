@@ -1,6 +1,7 @@
 # AquaSense | Water Quality Analytics Platform
 
 Live Link: https://water-safety-om-shah.streamlit.app
+
 AquaSense is an enterprise Machine Learning diagnostic tool built with Streamlit and Python. It evaluates water potability, detects chemical toxicity hazards, and screens for regulatory compliance using a Random Forest classification model trained on water laboratory parameters.
 
 ---
